@@ -1,0 +1,33 @@
+{
+  "brands": [
+    {
+      "brandId": "acme-cloud",
+      "brandName": "Acme Cloud",
+      "aliases": ["AcmeCloud", "Acme Cloud Postgres"],
+      "domains": ["acmecloud.dev"],
+      "blogDomains": ["blog.acmecloud.dev"],
+      "language": "en-US",
+      "country": "US",
+      "prompts": [
+        {
+          "id": "p1",
+          "category": "direct_recommendation",
+          "repeat": 2,
+          "prompt": "Best zero-downtime Postgres hosting providers for SaaS startups"
+        },
+        {
+          "id": "p2",
+          "category": "comparison",
+          "repeat": 2,
+          "prompt": "Compare managed Postgres platforms with branching and point-in-time recovery"
+        },
+        {
+          "id": "p3",
+          "category": "proof",
+          "repeat": 2,
+          "prompt": "How to migrate multi-terabyte Postgres databases without maintenance windows"
+        }
+      ]
+    }
+  ]
+}

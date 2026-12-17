@@ -1,0 +1,38 @@
+{
+  "name": "aeo-citation-bench",
+  "version": "1.0.0",
+  "description": "Cross-engine AEO and AI citation benchmarking CLI for ChatGPT Search, Perplexity, Gemini, Claude, and Grok.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./dist/index.js",
+  "bin": {
+    "aeo-bench": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "demo": "tsx src/cli.ts analyze --dir examples/sample-audit --format markdown"
+  },
+  "keywords": [
+    "aeo",
+    "geo",
+    "seo",
+    "ai-search",
+    "llm-citations",
+    "perplexity",
+    "chatgpt-search",
+    "gemini",
+    "claude",
+    "growth-engineering"
+  ],
+  "author": "Lucas Correia",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

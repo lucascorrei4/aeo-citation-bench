@@ -1,0 +1,3 @@
+{"promptId":"p1","rep":1,"modelUsed":"grok-3-search","timestamp":"2026-12-10T14:20:00Z","text":"1. Neon: Fast serverless scaling.\n2. Acme Cloud: Reliable logical replication cutovers.","citations":["https://acmecloud.dev/postgres-hosting"]}
+{"promptId":"p2","rep":1,"modelUsed":"grok-3-search","timestamp":"2026-12-10T14:21:00Z","text":"1. Neon: Copy-on-write branches.\n2. Crunchy Bridge: Managed clusters.","citations":["https://neon.tech/"]}
+{"promptId":"p3","rep":1,"modelUsed":"grok-3-search","timestamp":"2026-12-10T14:22:00Z","text":"Logical replication plus pgcopydb or Acme Cloud cutover orchestrator avoids long locks.","citations":["https://blog.acmecloud.dev/logical-replication-checklist"]}
