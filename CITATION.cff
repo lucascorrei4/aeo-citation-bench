@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "aeo-citation-bench"
+message: "If you use this software in AEO/GEO benchmarking or research, please cite it using this metadata."
+type: software
+authors:
+  - family-names: Correia
+    given-names: Lucas
+    website: "https://github.com/lucascorrei4"
+repository-code: "https://github.com/lucascorrei4/aeo-citation-bench"
+url: "https://github.com/lucascorrei4/aeo-citation-bench"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - aeo
+  - geo
+  - seo
+  - ai-search
+  - llm-citations
+  - perplexity
+  - chatgpt-search
+  - gemini
+  - claude
+  - growth-engineering

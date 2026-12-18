@@ -26,7 +26,18 @@
     "claude",
     "growth-engineering"
   ],
-  "author": "Lucas Correia",
+  "author": {
+    "name": "Lucas Correia",
+    "url": "https://github.com/lucascorrei4"
+  },
+  "homepage": "https://github.com/lucascorrei4/aeo-citation-bench#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucascorrei4/aeo-citation-bench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lucascorrei4/aeo-citation-bench/issues"
+  },
   "engines": {
     "node": ">=20.0.0"
   },
